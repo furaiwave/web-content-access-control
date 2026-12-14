@@ -1,0 +1,17 @@
+[package]
+name = "backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+idna = "1"
+percent-encoding = "2.3.2"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["macros", "rt-multi-thread", "net", "signal", "time"] }
+url = "2.5.9"
+
+[dev-dependencies]
+tower = { version = "0.5.3", features = ["util"] }
